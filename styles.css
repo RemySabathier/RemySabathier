@@ -89,15 +89,24 @@ img {
   margin-top: 0.75rem;
 }
 
+/* Logos are CSS backgrounds so search engines don't pick them as the page thumbnail */
 .bio-photo .affiliation-logo {
-  height: 24px;
-  width: auto;
+  display: inline-block;
+  background: center / contain no-repeat;
   opacity: 0.75;
   transition: opacity 0.2s ease;
 }
 
-.bio-photo .affiliation-logo[alt="Meta Logo"] {
+.bio-photo .logo-meta {
   height: 50px;
+  width: 89px;
+  background-image: url("imgs/meta.png");
+}
+
+.bio-photo .logo-ucl {
+  height: 24px;
+  width: 82px;
+  background-image: url("imgs/ucl.png");
 }
 
 .bio-photo .affiliation-logo:hover {
