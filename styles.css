@@ -208,7 +208,9 @@ img {
   overflow: hidden;
 }
 
-.paper-thumbnail img {
+.paper-thumbnail img,
+.paper-thumbnail video {
+  display: block;
   width: 200px;
   height: auto;
   border-radius: 4px;
@@ -216,7 +218,8 @@ img {
   transition: transform 0.2s ease;
 }
 
-.paper-thumbnail a:hover img {
+.paper-thumbnail a:hover img,
+.paper-thumbnail a:hover video {
   transform: scale(1.02);
 }
 
@@ -371,7 +374,8 @@ img {
     width: 100%;
   }
 
-  .paper-thumbnail img {
+  .paper-thumbnail img,
+  .paper-thumbnail video {
     width: 100%;
     max-width: 300px;
   }
