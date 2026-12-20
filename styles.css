@@ -218,6 +218,12 @@ img {
   transition: transform 0.2s ease;
 }
 
+/* The video thumbnail is 16:9: shown 2:1 like the GIFs, its top and bottom cropped */
+.paper-thumbnail video {
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
 .paper-thumbnail a:hover img,
 .paper-thumbnail a:hover video {
   transform: scale(1.02);
